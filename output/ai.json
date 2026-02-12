@@ -1,0 +1,25 @@
+{
+    "sentiment": "negative",
+    "key_themes": [
+        "late delivery",
+        "unresponsive customer support",
+        "good product quality",
+        "app instability",
+        "high pricing"
+    ],
+    "complaints": [
+        "delivery was very late",
+        "customer support did not respond",
+        "app crashes frequently",
+        "pricing feels expensive for the features provided"
+    ],
+    "positive_feedback": [
+        "product quality is good"
+    ],
+    "improvement_suggestions": [
+        "improve delivery times",
+        "enhance customer support responsiveness",
+        "fix app crashes",
+        "review pricing relative to features"
+    ]
+}

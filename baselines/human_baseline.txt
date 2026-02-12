@@ -1,0 +1,3 @@
+Sentiment: Negative
+Complaints: Delivery delay, App crashes
+Positive: Product quality

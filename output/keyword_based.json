@@ -1,0 +1,14 @@
+{
+    "baseline": "Keyword-Based",
+    "sentiment": "Negative",
+    "complaints": [
+        "late",
+        "crash",
+        "expensive"
+    ],
+    "key_themes": [
+        "late",
+        "crash",
+        "expensive"
+    ]
+}

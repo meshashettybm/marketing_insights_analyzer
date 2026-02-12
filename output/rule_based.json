@@ -1,0 +1,9 @@
+{
+    "baseline": "Rule-Based",
+    "sentiment": "Negative",
+    "complaints": [
+        "delivery",
+        "app"
+    ],
+    "improvement_suggestions": []
+}
